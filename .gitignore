@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+# ThinkFlow root .gitignore
+# Never commit secrets, local environment files, build output or user data.
+# ---------------------------------------------------------------------------
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Node / frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Vercel local link state and deployment metadata
+.vercel/
+**/.vercel/
+
+# Java / Maven build output
+target/
+
+# Verification screenshots and test reports
+artifacts/
+
+# User uploads and local audio recordings
+uploads/
+thinkflow-uploads/
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+*.opus
+
+# Logs and compiler output
+*.log
+compile_output.txt
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+*.pid
+
+# Local database backups
+backups/
+backup/
+db-backups/
+*.dump
+*.dump.gz
+*.backup
+*.sql.gz

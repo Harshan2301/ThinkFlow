@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-thinkflow}
+      POSTGRES_USER: ${POSTGRES_USER:-thinkflow}
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in docker/.env}"
+    ports:
+      # Loopback-only; default host port avoids the native local PostgreSQL port 5432.
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-thinkflow} -d ${POSTGRES_DB:-thinkflow}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  pgadmin:
+    image: dpage/pgadmin4
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: "${PGADMIN_DEFAULT_EMAIL:?PGADMIN_DEFAULT_EMAIL must be set in docker/.env}"
+      PGADMIN_DEFAULT_PASSWORD: "${PGADMIN_DEFAULT_PASSWORD:?PGADMIN_DEFAULT_PASSWORD must be set in docker/.env}"
+    ports:
+      # Loopback-only; default host port avoids the local backend port 8080.
+      - "127.0.0.1:${PGADMIN_PORT:-5050}:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  flyway:
+    image: flyway/flyway:latest
+    restart: "no"
+    command: migrate
+    environment:
+      FLYWAY_URL: "jdbc:postgresql://postgres:5432/${POSTGRES_DB:-thinkflow}"
+      FLYWAY_USER: "${POSTGRES_USER:-thinkflow}"
+      FLYWAY_PASSWORD: "${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in docker/.env}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
