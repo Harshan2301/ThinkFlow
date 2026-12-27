@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+  },
+  "include": [
+    "worker/runBackup.ts",
+    "worker/decryptBackup.ts",
+    "lib/audio-fetch.ts",
+    "lib/backup-runner.ts",
+    "lib/crypto-vault.ts",
+    "lib/db-dump.ts",
+    "lib/hash.ts",
+    "lib/lock.ts",
+    "lib/manifest.ts",
+    "lib/r2.ts"
+  ],
+  "exclude": ["tests", "**/*.test.ts"]
+}

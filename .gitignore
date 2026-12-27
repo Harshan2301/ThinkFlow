@@ -61,10 +61,10 @@ Thumbs.db
 *.rej
 *.pid
 
-# Local database backups
-backups/
-backup/
-db-backups/
+# Local database backups (root only; do not ignore source packages named backup)
+/backups/
+/backup/
+/db-backups/
 *.dump
 *.dump.gz
 *.backup
