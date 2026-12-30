@@ -2,15 +2,19 @@
 
 # ThinkFlow
 
-### From Thoughts to Action. Powered by Intelligence.
+### Your Thoughts. Structured by AI. Ready for Action.
 
-**An intelligent, voice-first productivity platform that turns everyday conversations into organized knowledge and actionable outcomes.**
+An AI-powered, voice-first productivity platform that transforms everyday thoughts, ideas, and conversations into structured information, intelligent summaries, and actionable tasks.
 
-ThinkFlow combines voice technology, Generative AI, and modern full-stack engineering to simplify how people capture ideas, process information, and manage their daily priorities.
+**Capture less manually. Understand more. Accomplish more.**
 
 <br/>
 
-`React` · `TypeScript` · `Java 21` · `Spring Boot` · `PostgreSQL` · `Generative AI`
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6DB33F?style=flat&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 <br/>
 
@@ -18,164 +22,161 @@ ThinkFlow combines voice technology, Generative AI, and modern full-stack engine
 
 ---
 
-## The Idea Behind ThinkFlow
+## Overview
 
-Great ideas don't always happen at convenient moments.
+Ideas rarely arrive in an organized format. They emerge during conversations, commutes, brainstorming sessions, and everyday activities. Capturing those thoughts is easy; turning them into something useful is often the difficult part.
 
-They emerge during commutes, conversations, brainstorming sessions, and everyday activities. Remembering, organizing, and converting these thoughts into meaningful actions can become a challenge.
+**ThinkFlow bridges that gap.**
 
-ThinkFlow introduces a more natural approach to productivity.
+ThinkFlow is a full-stack productivity application built around a simple idea: people should be able to express their thoughts naturally without having to manually organize every detail.
 
-Instead of manually documenting every thought, users can simply speak. The platform combines speech recognition and intelligent language processing to transform unstructured voice input into meaningful, structured information.
+Through voice recording, speech recognition, and Generative AI, ThinkFlow transforms unstructured audio into meaningful information. It identifies important ideas, generates concise summaries, and extracts actionable tasks, helping users move from spontaneous thinking to organized execution.
 
-From capturing spontaneous ideas to identifying important tasks and extracting key insights, ThinkFlow brings the entire thought-to-action process into one experience.
+By bringing voice interfaces and AI-powered information processing together, ThinkFlow creates a more intuitive approach to personal productivity.
 
-**Think less about organizing. Focus more on executing.**
+## Key Features
 
----
-
-## What ThinkFlow Offers
-
-### Voice-First Capture
-A simple recording experience for capturing spontaneous thoughts, conversations, reminders, and ideas without interrupting your workflow.
-
-### Intelligent Speech Recognition
-Converts recorded audio into readable text, making spoken information searchable, accessible, and easier to process.
-
-### AI-Powered Understanding
-Uses Generative AI to interpret unstructured information and identify its underlying meaning.
-
-### Contextual Summarization
-Transforms lengthy recordings and conversations into concise summaries that preserve the most important information.
-
-### Automatic Task Identification
-Recognizes actionable statements and converts them into structured tasks with relevant priorities and deadlines.
-
-### Centralized Recording Management
-Provides a unified environment for accessing recordings, reviewing transcripts, and managing extracted information.
-
-### Secure User Experience
-Implements authentication and protected application resources to support secure access to personal productivity data.
-
----
-
-## Technology Architecture
-
-ThinkFlow is built around a modular full-stack architecture that separates presentation, business logic, AI processing, and data persistence.
-
-### Frontend Engineering
-
-| Technology | Purpose |
+| Feature | Description |
 |---|---|
-| React 19 | Interactive user interfaces |
+| **Voice Capture** | Record thoughts, ideas, reminders, and conversations through an intuitive audio recording experience. |
+| **Speech-to-Text** | Convert audio recordings into readable text using AI-powered speech recognition. |
+| **AI Summarization** | Generate concise summaries from lengthy recordings and transcribed conversations. |
+| **Key Point Extraction** | Identify and organize the most relevant information from recorded content. |
+| **Intelligent Task Extraction** | Transform actionable statements into structured tasks with priorities and deadlines. |
+| **Recording Management** | Upload, play, review, edit, and manage saved recordings and transcripts. |
+| **Task Management** | View and manage tasks generated from captured information. |
+| **Secure Authentication** | Protect user accounts and application resources through JWT-based authentication. |
+| **Persistent Data Storage** | Maintain application information using PostgreSQL and Hibernate. |
+
+## How ThinkFlow Works
+
+ThinkFlow follows a voice-to-action workflow that converts natural speech into structured productivity information.
+
+1. **Capture:** Record a thought, idea, reminder, or conversation.
+2. **Transcribe:** Convert the recorded audio into text using speech recognition.
+3. **Understand:** Process the transcript using Generative AI.
+4. **Organize:** Generate summaries, extract key points, and identify actionable tasks.
+5. **Manage:** Store and access the resulting information through the ThinkFlow application.
+
+### Processing Pipeline
+
+```mermaid
+flowchart TD
+    A[User Voice Input] --> B[Audio Recording]
+    B --> C[Speech Recognition]
+    C --> D[Text Transcription]
+    D --> E[AI-Powered Analysis]
+
+    E --> F[Summaries]
+    E --> G[Key Points]
+    E --> H[Actionable Tasks]
+
+    F --> I[Structured Information]
+    G --> I
+    H --> I
+
+    I --> J[PostgreSQL Database]
+    J --> K[ThinkFlow Dashboard]
+```
+
+---
+
+## Technology Stack
+
+ThinkFlow uses a modern full-stack architecture combining frontend development, backend engineering, relational data management, and AI services.
+
+### Frontend
+
+| Technology | Role |
+|---|---|
+| React 19 | Component-based user interface |
 | TypeScript | Type-safe application development |
-| Vite | Modern frontend tooling |
-| Tailwind CSS | UI styling |
-| REST API | Frontend-backend communication |
+| Vite | Frontend development and build tooling |
+| CSS | Application styling and responsive interfaces |
 
-### Backend Engineering
+### Backend
 
-| Technology | Purpose |
+| Technology | Role |
 |---|---|
-| Java 21 | Core application development |
+| Java 21 | Core application logic |
 | Spring Boot 3 | Backend application framework |
-| Spring Security | Authentication and authorization |
-| Spring Data JPA | Database interaction |
+| Spring Security | Authentication and access control |
+| Spring Data JPA | Database access and persistence |
 | Hibernate | Object-relational mapping |
 | Maven | Dependency and build management |
 
-### Data Infrastructure
+### Database
 
-| Technology | Purpose |
+| Technology | Role |
 |---|---|
-| PostgreSQL 16 | Relational database |
-| Flyway | Database schema versioning |
-| Hibernate ORM | Data persistence |
+| PostgreSQL 16 | Relational data storage |
+| Flyway | Database schema versioning and migrations |
 
-### Artificial Intelligence
+### AI & Speech Processing
 
-| Technology | Purpose |
+| Technology | Role |
 |---|---|
-| Groq API | AI inference integration |
-| Whisper | Speech-to-text processing |
-| Large Language Models | Natural language understanding |
-| Generative AI | Summarization and information extraction |
+| OpenAI API | Generative AI integration |
+| Whisper | Speech-to-text transcription |
+| Large Language Models | Natural language understanding and content processing |
+
+### Application Security
+
+- JWT-based authentication.
+- Protected backend resources.
+- Spring Security integration.
+- Environment-based credential management.
 
 ---
 
-## How It Works
+## System Architecture
 
-ThinkFlow connects voice capture, intelligent processing, and task organization through a unified workflow.
+ThinkFlow follows a decoupled architecture in which the frontend, backend, AI services, and database operate as distinct application components.
 
-```text
-             USER INPUT
-                  |
-                  v
-           VOICE CAPTURE
-                  |
-                  v
-          AUDIO PROCESSING
-                  |
-                  v
-        SPEECH RECOGNITION
-                  |
-                  v
-          TEXT TRANSCRIPTION
-                  |
-                  v
-          GENERATIVE AI
-                  |
-          +-------+-------+
-          |       |       |
-          v       v       v
-       SUMMARY  INSIGHTS  TASKS
-          |       |       |
-          +-------+-------+
-                  |
-                  v
-        STRUCTURED INFORMATION
-                  |
-                  v
-          POSTGRESQL DATABASE
-                  |
-                  v
-        THINKFLOW APPLICATION
+```mermaid
+flowchart TB
+    U[User] --> FE[React Frontend]
+
+    FE --> API[Spring Boot REST API]
+
+    API --> SEC[Spring Security / JWT]
+    SEC --> SVC[Backend Services]
+
+    SVC --> AI[AI Processing Services]
+    SVC --> DB[(PostgreSQL)]
+
+    AI --> STT[Whisper Speech Recognition]
+    AI --> LLM[OpenAI Language Models]
+
+    STT --> SVC
+    LLM --> SVC
+
+    DB --> SVC
+    SVC --> API
+    API --> FE
 ```
 
-### Application Architecture
+### Architectural Responsibilities
 
-```text
-                 CLIENT
-                   |
-                   v
-            REACT FRONTEND
-           TypeScript / Vite
-                   |
-                   v
-              REST APIs
-                   |
-                   v
-            SPRING BOOT
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-     SECURITY LAYER     AI SERVICES
-     JWT Authentication  Groq / Whisper
-          |                 |
-          +--------+--------+
-                   |
-                   v
-              DATA LAYER
-               Hibernate
-                   |
-                   v
-              POSTGRESQL
-```
+**Frontend Layer**
+
+Provides the user-facing experience for authentication, audio recording, transcript management, AI-generated insights, and task organization.
+
+**Backend Layer**
+
+Handles application logic, API requests, authentication, recording management, and communication with external AI services.
+
+**AI Integration Layer**
+
+Processes audio and textual information through speech recognition and language models to generate structured productivity data.
+
+**Data Layer**
+
+Manages persistent application data using PostgreSQL, with Hibernate handling object-relational mapping and Flyway managing database migrations.
 
 ---
 
-## Project Structure
+## Repository Structure
 
 ```text
 ThinkFlow/
@@ -183,6 +184,7 @@ ThinkFlow/
 ├── thinkflow-frontend/
 │   ├── public/
 │   ├── src/
+│   ├── index.html
 │   ├── package.json
 │   └── vite.config.ts
 │
@@ -191,12 +193,15 @@ ThinkFlow/
 │       ├── src/
 │       │   └── main/
 │       │       ├── java/
-│       │       │   └── com/thinkflow/
+│       │       │   └── com/thinkflow/backend/
 │       │       └── resources/
+│       │           ├── application.properties
 │       │           └── db/migration/
 │       └── pom.xml
 │
 ├── .github/
+│   └── workflows/
+│
 ├── .gitignore
 ├── .env.example
 ├── LICENSE
@@ -205,17 +210,22 @@ ThinkFlow/
 
 ---
 
-## Running Locally
+## Getting Started
+
+Follow the instructions below to run ThinkFlow in a local development environment.
 
 ### Prerequisites
 
-- Java 21 or later
-- Node.js and npm
-- PostgreSQL 16 or later
-- Maven
-- Groq API credentials
+Install the following dependencies:
 
-### Clone the Repository
+- Java Development Kit (JDK) 21+
+- Node.js and npm
+- PostgreSQL 16+
+- Apache Maven
+- Git
+- OpenAI API credentials
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Harshan2301/ThinkFlow.git
@@ -223,11 +233,30 @@ git clone https://github.com/Harshan2301/ThinkFlow.git
 cd ThinkFlow
 ```
 
-### Backend Setup
+### 2. Configure PostgreSQL
 
-Configure the PostgreSQL database and required environment variables.
+Create a PostgreSQL database named `thinkflow` and configure the backend database connection using your local credentials.
 
-Then execute:
+Update the relevant datasource settings in:
+
+```text
+backend/thinkflow-backend/src/main/resources/application.properties
+```
+
+### 3. Configure AI Credentials
+
+Provide the API credentials required by the backend through environment variables.
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+WHISPER_API_KEY=your_whisper_api_key
+```
+
+Use the credential configuration supported by the backend. Keep API keys and database passwords private.
+
+### 4. Run the Backend
+
+From the repository root:
 
 ```bash
 cd backend/thinkflow-backend
@@ -235,15 +264,15 @@ cd backend/thinkflow-backend
 mvn spring-boot:run
 ```
 
-Backend URL:
+The backend application is available at:
 
 ```text
 http://localhost:8080
 ```
 
-### Frontend Setup
+### 5. Run the Frontend
 
-Open another terminal from the repository root:
+Open a separate terminal from the repository root:
 
 ```bash
 cd thinkflow-frontend
@@ -253,91 +282,64 @@ npm install
 npm run dev
 ```
 
-Frontend URL:
+The frontend development server is available at:
 
 ```text
 http://localhost:5173
 ```
 
-### Environment Configuration
+### 6. Access the Application
 
-Configure the necessary application credentials through environment variables.
-
-Example configuration:
-
-```env
-DB_URL=jdbc:postgresql://localhost:5432/thinkflow
-DB_USERNAME=thinkflow
-DB_PASSWORD=your_database_password
-
-GROQ_API_KEY=your_groq_api_key
-```
-
-Keep all credentials private. Never commit actual API keys, database passwords, or authentication secrets to the repository.
+Open the frontend URL in your browser, create an account, and sign in to access the ThinkFlow application.
 
 ---
 
 ## Engineering Principles
 
-ThinkFlow brings together several important software engineering concepts:
+ThinkFlow is built around the following software engineering principles:
 
-**Modular Architecture**
-
-Separating frontend, backend, AI services, and data responsibilities for maintainability and scalability.
-
-**Security by Design**
-
-Using JWT authentication, Spring Security, and protected application resources.
-
-**API-Driven Development**
-
-Building independent application layers that communicate through structured REST APIs.
-
-**Reliable Data Management**
-
-Using PostgreSQL, Hibernate, and Flyway to manage relational data and database evolution.
-
-**AI-Driven Automation**
-
-Applying speech recognition and language models to reduce manual information processing.
-
-**User-Centric Design**
-
-Prioritizing an intuitive voice-first experience that minimizes friction between capturing information and taking action.
+| Principle | Implementation |
+|---|---|
+| Separation of Concerns | Independent frontend, backend, AI, and data layers. |
+| API-Driven Architecture | RESTful communication between application components. |
+| Application Security | JWT authentication and Spring Security. |
+| Data Integrity | Relational persistence and database migrations. |
+| Maintainability | Modular backend services and component-based frontend development. |
+| AI Integration | External speech recognition and language processing services. |
+| Configuration Management | Environment-based application credentials and configuration. |
 
 ---
 
-## The Vision
+## Project Vision
 
-ThinkFlow goes beyond traditional note-taking and task management.
+ThinkFlow explores a more natural relationship between people and productivity software.
 
-It explores a different way of interacting with productivity software: communicating naturally and allowing intelligent systems to handle the organization.
+Traditional productivity applications often require users to manually write, categorize, prioritize, and organize information. ThinkFlow shifts that interaction toward natural communication.
 
-The goal is to bring together thoughts, conversations, ideas, reminders, and responsibilities in a single intelligent workspace.
+The broader vision is to create an intelligent workspace where ideas can be captured instantly, information can be understood contextually, and meaningful actions can emerge automatically.
 
-A place where information doesn't simply get recorded — it becomes useful.
+**From the moment an idea is spoken to the moment it becomes an action, ThinkFlow aims to make the entire process effortless.**
 
 ---
 
-## Developer
+## Author
 
 **Harshan Kumar**
 
-Computer Science graduate focused on full-stack development, backend engineering, Artificial Intelligence, and Generative AI.
+Computer Science graduate interested in full-stack development, backend engineering, Artificial Intelligence, and Generative AI.
 
-ThinkFlow represents an exploration of building practical AI-powered applications through modern software engineering.
+**GitHub:** [Harshan2301](https://github.com/Harshan2301)
 
-- **GitHub:** [Harshan2301](https://github.com/Harshan2301)
-- **Project:** [ThinkFlow Repository](https://github.com/Harshan2301/ThinkFlow)
+**Project Repository:** [ThinkFlow](https://github.com/Harshan2301/ThinkFlow)
 
 ---
 
 <div align="center">
 
-# THINKFLOW
+## THINKFLOW
 
-### Capture Naturally. Think Clearly. Execute Intelligently.
+**Your Thoughts. Structured by AI. Ready for Action.**
 
-*Your thoughts deserve more than a place to be stored.*
+*Capture naturally. Think clearly. Execute intelligently.*
 
 </div>
